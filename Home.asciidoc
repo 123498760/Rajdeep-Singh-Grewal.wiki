@@ -1,3 +1,4 @@
+image::Jpg indian.jpg
 Name: Rajdeep Singh Grewal
 Birth date: 7 March 1988
 Birth place: Ludhiana
